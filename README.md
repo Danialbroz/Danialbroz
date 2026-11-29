@@ -98,14 +98,6 @@ Keeping college assignments organised, so deadlines never sneak up.
 
 <img src="https://streak-stats.demolab.com/?user=Danialbroz&theme=tokyonight&hide_border=true&border_radius=10" alt="Streak" />
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Danialbroz&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="Trophies" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Danialbroz&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity graph" width="100%" />
-
 </div>
 
 ---
