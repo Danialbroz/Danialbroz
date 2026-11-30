@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://danialbroz.github.io/Danialbroz/">
-  <img src="assets/banner.svg?v=2" width="100%" alt="Danialbroz - networking student, front-end builder, streak defender" />
+  <img src="assets/sphere-banner.svg" width="100%" alt="Danialbroz - networking student, front-end builder, streak defender" />
 </a>
 
 <sub>✨ <a href="https://danialbroz.github.io/Danialbroz/">Click the banner to play with the sphere</a> (drag, hover, ripple)</sub>
