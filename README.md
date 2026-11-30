@@ -100,11 +100,11 @@ Keeping college assignments organised, so deadlines never sneak up.
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Danialbroz&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="Trophies" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Danialbroz&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity graph" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Danialbroz/Danialbroz/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Danialbroz/Danialbroz/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Danialbroz/Danialbroz/output/github-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
