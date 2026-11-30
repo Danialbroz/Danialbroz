@@ -106,32 +106,6 @@ Keeping college assignments organised, so deadlines never sneak up.
   <img width="99%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danialbroz&layout=compact&theme=tokyonight&hide_border=true&card_width=990&border_radius=10" alt="Top Langs" />
 </p>
 
----
-
-## 🎯 Currently Loading...
-
-```text
-[██████████░░░░░░░░░░]  50%  🌐 Learning networking at college
-[████████████░░░░░░░░]  60%  💻 Levelling up front-end skills
-[████████████████████] 100%  🔥 Keeping the contribution streak alive
-```
-
----
-
-## 📊 Stats Dashboard
-
-<div align="center">
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=Danialbroz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&card_width=495&border_radius=10" alt="Stats" /></td>
-    <td width="50%" align="center"><img width="100%" src="https://streak-stats.demolab.com/?user=Danialbroz&theme=tokyonight&hide_border=true&border_radius=10" alt="Streak" /></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danialbroz&layout=compact&theme=tokyonight&hide_border=true&card_width=990&border_radius=10" alt="Top Langs" /></td>
-  </tr>
-</table>
-
 <br/>
 
 <picture>
