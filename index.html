@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0d1117">
-<title>DANIAL</title>
+<title>Danialbroz</title>
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
@@ -17,10 +17,8 @@
     align-items: center; justify-content: center; text-align: center;
     pointer-events: none; padding: 0 16px;
   }
-  h1 {
-    margin: 0; font-size: clamp(48px, 15vw, 150px); font-weight: 800; letter-spacing: .1em;
-    padding-left: .1em; text-shadow: 0 4px 30px rgba(0, 0, 0, .55);
-  }
+  h1 { margin: 0; line-height: 0; }
+  h1 img { width: clamp(260px, 62vw, 700px); height: auto; display: block; filter: drop-shadow(0 4px 24px rgba(0, 0, 0, .6)); }
   p.sub { margin: .6em 0 0; font-size: clamp(13px, 2.6vw, 20px); color: #e6edf3; text-shadow: 0 2px 12px rgba(0,0,0,.7); }
   .hint {
     position: fixed; left: 0; right: 0; bottom: calc(20px + env(safe-area-inset-bottom));
@@ -40,7 +38,7 @@
 <canvas id="c" aria-label="Interactive dotted sphere. Drag to spin, hover to push the dots, click for a ripple."></canvas>
 <a class="back" href="https://github.com/Danialbroz">&larr; GitHub</a>
 <div class="title">
-  <h1>DANIAL</h1>
+  <h1><img src="assets/name.svg" alt="Danialbroz"></h1>
   <p class="sub">networking student &bull; front-end builder &bull; streak defender</p>
 </div>
 <div class="hint" id="hint">drag to spin &middot; hover to push &middot; click for a ripple</div>
@@ -102,7 +100,7 @@
   canvas.addEventListener('pointercancel', release);
   canvas.addEventListener('pointerleave', () => { hovering = false; });
 
-  const radius = () => Math.min(W, H) * (W < 600 ? .36 : .33);
+  const radius = () => Math.min(W, H) * (W < 600 ? .44 : .42);
 
   // Project with current rotation. Returns screen x/y and depth (0 back .. 1 front).
   function rot(p) {
