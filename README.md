@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://danialbroz.github.io/Danialbroz/">
-  <img src="assets/banner.svg" width="100%" alt="Danialbroz - networking student, front-end builder, streak defender" />
+  <img src="assets/banner.svg?v=2" width="100%" alt="Danialbroz - networking student, front-end builder, streak defender" />
 </a>
 
 <sub>✨ <a href="https://danialbroz.github.io/Danialbroz/">Click the banner to play with the sphere</a> (drag, hover, ripple)</sub>
@@ -80,6 +80,31 @@ Keeping college assignments organised, so deadlines never sneak up.
 </td>
 </tr>
 </table>
+
+---
+
+## 🎯 Currently Loading...
+
+```text
+[██████████░░░░░░░░░░]  50%  🌐 Learning networking at college
+[████████████░░░░░░░░]  60%  💻 Levelling up front-end skills
+[████████████████████] 100%  🔥 Keeping the contribution streak alive
+```
+
+---
+
+## 📊 Stats Dashboard
+
+<div align="center">
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Danialbroz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&card_width=495&border_radius=10&custom_title=Danialbroz%27s%20GitHub%20Stats" alt="Stats" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=Danialbroz&theme=tokyonight&hide_border=true&border_radius=10" alt="Streak" />
+</p>
+
+<p align="center">
+  <img width="99%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danialbroz&layout=compact&theme=tokyonight&hide_border=true&card_width=990&border_radius=10" alt="Top Langs" />
+</p>
 
 ---
 
