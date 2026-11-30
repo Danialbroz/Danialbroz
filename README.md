@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a66c2,50:7928ca,100:ff0080&height=240&section=header&text=DANIAL&fontSize=90&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=networking%20student%20%E2%80%A2%20front-end%20builder%20%E2%80%A2%20streak%20defender&descSize=18&descAlignY=62" width="100%" alt="Danial banner" />
+<a href="https://danialbroz.github.io/Danialbroz/">
+  <img src="assets/banner.svg" width="100%" alt="DANIAL - networking student, front-end builder, streak defender" />
+</a>
+
+<sub>✨ <a href="https://danialbroz.github.io/Danialbroz/">Click the banner to play with the sphere</a> (drag, hover, ripple)</sub>
 
 <a href="https://github.com/Danialbroz">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&multiline=false&width=700&height=50&lines=%24+ping+the+future+...+64+bytes+from+success;Packets+by+day%2C+pixels+by+night+%E2%9A%A1;Diploma+in+Networking+%F0%9F%8C%90;Shipping+web+apps+on+the+side+%F0%9F%9A%80;Never+breaking+the+streak+%F0%9F%94%A5" alt="Typing animation" />
