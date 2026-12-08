@@ -1,5 +1,0 @@
-# Only these files are published to Cloudflare
-*
-!index.html
-!assets
-!assets/*
